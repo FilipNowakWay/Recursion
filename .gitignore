@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Build & coverage outputs
+dist/
+coverage/
+
+# Environment & logs
+.env
+npm-debug.log*
+
+# Editor & OS clutter
+.DS_Store
+.vscode/
+.idea/

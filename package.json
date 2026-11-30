@@ -1,0 +1,16 @@
+{
+  "name": "Recursion",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.4",
+    "@babel/preset-env": "^8.1.4",
+    "babel-jest": "^30.5.2",
+    "jest": "^30.5.2"
+  }
+}
