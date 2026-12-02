@@ -1,7 +1,6 @@
 export function fibs(n) {
   if (n === 0) return [];
   if (n === 1) return [0];
-  if (n === 2) return [0, 1];
 
   let result = [0, 1];
 
@@ -14,4 +13,14 @@ export function fibs(n) {
   return result;
 }
 
-export function fibsRec(n) {}
+export function fibsRec(n) {
+  if (n === 0) return [];
+  if (n === 1) return [0];
+  if (n === 2) return [0, 1];
+
+  const prev = fibsRec(n - 1);
+  const nextValue = prev[prev.length - 1] + prev[prev.length - 2];
+  prev.push(nextValue);
+
+  return prev;
+}
