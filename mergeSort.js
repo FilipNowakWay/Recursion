@@ -10,7 +10,6 @@ export function mergeSort(arr) {
   let i = 0;
   let j = 0;
 
-  // Compare front elements while both halves still have items left
   while (i < left.length && j < right.length) {
     if (left[i] <= right[j]) {
       store.push(left[i]);
@@ -21,6 +20,5 @@ export function mergeSort(arr) {
     }
   }
 
-  // One half is now empty; attach whatever remains from the other half
   return [...store, ...left.slice(i), ...right.slice(j)];
 }
